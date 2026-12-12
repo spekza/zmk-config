@@ -1,0 +1,10 @@
+#include "splitkb_aurora_sofle.dtsi"
+
+&kscan {
+    // ROW0: P1.01 replaces P0.29 (Pro Micro D20) on the left half.
+    row-gpios = <&gpio1 1 (GPIO_PULL_DOWN | GPIO_ACTIVE_HIGH)>,
+                <&pro_micro 15 (GPIO_PULL_DOWN | GPIO_ACTIVE_HIGH)>,
+                <&pro_micro 18 (GPIO_PULL_DOWN | GPIO_ACTIVE_HIGH)>,
+                <&pro_micro 19 (GPIO_PULL_DOWN | GPIO_ACTIVE_HIGH)>,
+                <&pro_micro 14 (GPIO_PULL_DOWN | GPIO_ACTIVE_HIGH)>;
+};
