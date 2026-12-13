@@ -1,0 +1,42 @@
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/gpio/gpio.h>
+
+&kscan0 {
+    input-gpios =
+        <&gpio1 1 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&gpio1 2 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&gpio1 7 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 20 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 15 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 18 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 6 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 7 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 8 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 9 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 10 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 14 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 16 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 0 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 1 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 19 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 2 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+        <&pro_micro 21 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+};
+
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+
+        default_layer {
+            bindings = <
+                &kp A &kp B &kp C
+                &kp D &kp E &kp F
+                &kp G &kp H &kp I
+                &kp J &kp K &kp L
+                &kp M &kp N &kp O
+                &kp P &kp Q &kp R
+            >;
+        };
+    };
+};
