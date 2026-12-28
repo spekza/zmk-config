@@ -46,13 +46,14 @@ RC(3,0) RC(3,1) RC(3,2) RC(3,3) RC(3,4) RC(3,5) RC(4,5) RC(4,6) RC(3,6) RC(3,7) 
         >;
     };
 
+    // Disabled placeholders preserve the two remote sensor indices.
     left_encoder: left_encoder {
         compatible = "alps,ec11";
         steps = <144>;
         status = "disabled";
 
-        a-gpios = <&pro_micro 16 GPIO_PULL_UP>;
-        b-gpios = <&pro_micro 10 GPIO_PULL_UP>;
+        a-gpios = <&xiao_d 0 GPIO_PULL_UP>;
+        b-gpios = <&xiao_d 1 GPIO_PULL_UP>;
     };
 
     right_encoder: right_encoder {
@@ -60,8 +61,8 @@ RC(3,0) RC(3,1) RC(3,2) RC(3,3) RC(3,4) RC(3,5) RC(4,5) RC(4,6) RC(3,6) RC(3,7) 
         steps = <144>;
         status = "disabled";
 
-        a-gpios = <&pro_micro 16 GPIO_PULL_UP>;
-        b-gpios = <&pro_micro 10 GPIO_PULL_UP>;
+        a-gpios = <&xiao_d 0 GPIO_PULL_UP>;
+        b-gpios = <&xiao_d 1 GPIO_PULL_UP>;
     };
 
     sensors: sensors {
